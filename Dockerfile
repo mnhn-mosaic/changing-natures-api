@@ -1,4 +1,6 @@
-FROM node:18 AS process-dev
+FROM node:24 AS process-dev
+
+ENV NODE_USE_ENV_PROXY=1
 
 # Install pnpm and pm2
 RUN npm install -g pnpm pm2
